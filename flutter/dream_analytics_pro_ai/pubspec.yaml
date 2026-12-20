@@ -1,0 +1,18 @@
+name: dream_analytics_pro_ai
+description: مختبر كمّي — احتمال، قيمة متوقعة، مونت كارلو، اختبار تاريخي، مخاطر، كيلي، ومصفوفة تغاير المحفظة.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
